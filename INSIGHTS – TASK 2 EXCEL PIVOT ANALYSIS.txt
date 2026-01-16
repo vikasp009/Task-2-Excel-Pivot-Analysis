@@ -1,0 +1,11 @@
+INSIGHTS – TASK 2: EXCEL PIVOT ANALYSIS
+
+1. The Technology category generates the highest total sales, making it the primary revenue-driving segment.
+
+2. The West region contributes the highest overall sales compared to other regions, indicating strong regional demand.
+
+3. The Consumer segment consistently records higher sales across most regions than Corporate and Home Office segments.
+
+4. Furniture category sales show noticeable variation across regions, suggesting region-specific purchasing behavior.
+
+5. Sales performance is strongly influenced by both region and customer segment, highlighting opportunities for targeted marketing strategies.
